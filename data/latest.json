@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated": "2026-11-30T15:30:36+0000",
+  "updated": "2026-11-30T16:00:38+0000",
   "races": [
     {
       "time": "12:00",
@@ -3563,8 +3563,11 @@
           "trnc": null,
           "cjkc": 22.0,
           "total": 78.65,
-          "pos": 0,
-          "res": null
+          "pos": 2,
+          "res": "PLACE",
+          "stake": 0.17,
+          "bet_profit": -0.05,
+          "bank_after": 16.76
         },
         {
           "rank": 2,
@@ -3586,8 +3589,11 @@
           "trnc": null,
           "cjkc": null,
           "total": 52.71,
-          "pos": 0,
-          "res": null
+          "pos": 1,
+          "res": "WIN",
+          "stake": 0.17,
+          "bet_profit": 0.15,
+          "bank_after": 16.76
         },
         {
           "rank": 3,
@@ -3610,7 +3616,7 @@
           "cjkc": null,
           "total": 50.33,
           "pos": 0,
-          "res": null
+          "res": "NR"
         },
         {
           "rank": 4,
@@ -3632,8 +3638,8 @@
           "trnc": null,
           "cjkc": null,
           "total": 13.690000000000001,
-          "pos": 0,
-          "res": null
+          "pos": 5,
+          "res": "LOSE"
         },
         {
           "rank": 5,
@@ -3678,8 +3684,8 @@
           "trnc": null,
           "cjkc": null,
           "total": 12.7,
-          "pos": 0,
-          "res": null
+          "pos": 6,
+          "res": "LOSE"
         },
         {
           "rank": 7,
@@ -3701,8 +3707,8 @@
           "trnc": null,
           "cjkc": null,
           "total": 11.0,
-          "pos": 0,
-          "res": null
+          "pos": 4,
+          "res": "LOSE"
         },
         {
           "rank": 8,
@@ -3724,8 +3730,8 @@
           "trnc": null,
           "cjkc": null,
           "total": 7.14,
-          "pos": 0,
-          "res": null
+          "pos": 3,
+          "res": "LOSE"
         },
         {
           "rank": 9,
@@ -3747,8 +3753,8 @@
           "trnc": null,
           "cjkc": null,
           "total": 3.03,
-          "pos": 0,
-          "res": null
+          "pos": 7,
+          "res": "LOSE"
         }
       ]
     },
@@ -7038,6 +7044,6 @@
   ],
   "bank": {
     "start": 17.3,
-    "end": 16.66
+    "end": 16.76
   }
 }
