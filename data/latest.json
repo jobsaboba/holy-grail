@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "updated": "2026-12-01T19:31:02+0000",
+  "updated": "2026-12-01T20:01:06+0000",
   "races": [
     {
       "time": "11:50",
@@ -7841,8 +7841,11 @@
           "trnc": null,
           "cjkc": null,
           "total": 172.5,
-          "pos": 0,
-          "res": null
+          "pos": 6,
+          "res": "LOSE",
+          "stake": 0.13,
+          "bet_profit": -0.13,
+          "bank_after": 13.14
         },
         {
           "rank": 2,
@@ -7887,8 +7890,11 @@
           "trnc": null,
           "cjkc": null,
           "total": 113.08,
-          "pos": 0,
-          "res": null
+          "pos": 1,
+          "res": "WIN",
+          "stake": 0.13,
+          "bet_profit": 0.31,
+          "bank_after": 13.14
         },
         {
           "rank": 4,
@@ -7910,8 +7916,8 @@
           "trnc": null,
           "cjkc": null,
           "total": 94.95,
-          "pos": 0,
-          "res": null
+          "pos": 5,
+          "res": "LOSE"
         },
         {
           "rank": 5,
@@ -7933,8 +7939,8 @@
           "trnc": null,
           "cjkc": null,
           "total": 92.0,
-          "pos": 0,
-          "res": null
+          "pos": 4,
+          "res": "LOSE"
         },
         {
           "rank": 6,
@@ -7956,8 +7962,8 @@
           "trnc": null,
           "cjkc": null,
           "total": 84.56,
-          "pos": 0,
-          "res": null
+          "pos": 2,
+          "res": "PLACE"
         },
         {
           "rank": 7,
@@ -7979,8 +7985,8 @@
           "trnc": null,
           "cjkc": null,
           "total": 62.129999999999995,
-          "pos": 0,
-          "res": null
+          "pos": 3,
+          "res": "LOSE"
         },
         {
           "rank": 8,
@@ -8002,14 +8008,14 @@
           "trnc": null,
           "cjkc": null,
           "total": 53.67,
-          "pos": 0,
-          "res": null
+          "pos": 7,
+          "res": "LOSE"
         }
       ]
     }
   ],
   "bank": {
     "start": 14.96,
-    "end": 12.96
+    "end": 13.14
   }
 }
