@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "updated": "2026-12-05T14:00:54+0000",
+  "updated": "2026-12-05T14:31:06+0000",
   "races": [
     {
       "time": "11:31",
@@ -3942,8 +3942,11 @@
           "trnc": 24.0,
           "cjkc": null,
           "total": 148.88,
-          "pos": 0,
-          "res": null
+          "pos": 14,
+          "res": "LOSE",
+          "stake": 0.09,
+          "bet_profit": -0.09,
+          "bank_after": 8.26
         },
         {
           "rank": 2,
@@ -3965,8 +3968,11 @@
           "trnc": 44.0,
           "cjkc": null,
           "total": 107.0,
-          "pos": 0,
-          "res": null
+          "pos": 15,
+          "res": "LOSE",
+          "stake": 0.09,
+          "bet_profit": -0.09,
+          "bank_after": 8.26
         },
         {
           "rank": 3,
@@ -3989,7 +3995,10 @@
           "cjkc": null,
           "total": 97.69,
           "pos": 0,
-          "res": null
+          "res": "LOSE",
+          "stake": 0.09,
+          "bet_profit": -0.09,
+          "bank_after": 8.26
         },
         {
           "rank": 4,
@@ -4011,8 +4020,8 @@
           "trnc": null,
           "cjkc": 27.0,
           "total": 93.53999999999999,
-          "pos": 0,
-          "res": null
+          "pos": 13,
+          "res": "LOSE"
         },
         {
           "rank": 5,
@@ -4034,8 +4043,8 @@
           "trnc": null,
           "cjkc": null,
           "total": 87.0,
-          "pos": 0,
-          "res": null
+          "pos": 1,
+          "res": "WIN"
         },
         {
           "rank": 6,
@@ -4057,8 +4066,8 @@
           "trnc": null,
           "cjkc": null,
           "total": 85.51,
-          "pos": 0,
-          "res": null
+          "pos": 11,
+          "res": "LOSE"
         },
         {
           "rank": 7,
@@ -4104,7 +4113,7 @@
           "cjkc": null,
           "total": 84.46000000000001,
           "pos": 0,
-          "res": null
+          "res": "LOSE"
         },
         {
           "rank": 9,
@@ -4127,7 +4136,7 @@
           "cjkc": null,
           "total": 83.24,
           "pos": 0,
-          "res": null
+          "res": "LOSE"
         },
         {
           "rank": 10,
@@ -4149,8 +4158,8 @@
           "trnc": null,
           "cjkc": null,
           "total": 71.16,
-          "pos": 0,
-          "res": null
+          "pos": 7,
+          "res": "LOSE"
         },
         {
           "rank": 11,
@@ -4172,8 +4181,8 @@
           "trnc": null,
           "cjkc": null,
           "total": 70.91,
-          "pos": 0,
-          "res": null
+          "pos": 2,
+          "res": "PLACE"
         },
         {
           "rank": 12,
@@ -4195,8 +4204,8 @@
           "trnc": null,
           "cjkc": null,
           "total": 59.5,
-          "pos": 0,
-          "res": null
+          "pos": 12,
+          "res": "LOSE"
         },
         {
           "rank": 13,
@@ -4218,8 +4227,8 @@
           "trnc": null,
           "cjkc": null,
           "total": 55.26,
-          "pos": 0,
-          "res": null
+          "pos": 16,
+          "res": "LOSE"
         },
         {
           "rank": 14,
@@ -4241,8 +4250,8 @@
           "trnc": null,
           "cjkc": null,
           "total": 49.08,
-          "pos": 0,
-          "res": null
+          "pos": 5,
+          "res": "LOSE"
         },
         {
           "rank": 15,
@@ -4264,8 +4273,8 @@
           "trnc": null,
           "cjkc": null,
           "total": 43.91,
-          "pos": 0,
-          "res": null
+          "pos": 6,
+          "res": "LOSE"
         },
         {
           "rank": 16,
@@ -4287,8 +4296,8 @@
           "trnc": null,
           "cjkc": null,
           "total": 41.0,
-          "pos": 0,
-          "res": null
+          "pos": 4,
+          "res": "PLACE"
         },
         {
           "rank": 17,
@@ -4310,8 +4319,8 @@
           "trnc": null,
           "cjkc": null,
           "total": 41.0,
-          "pos": 0,
-          "res": null
+          "pos": 9,
+          "res": "LOSE"
         },
         {
           "rank": 18,
@@ -4333,8 +4342,8 @@
           "trnc": null,
           "cjkc": null,
           "total": 38.0,
-          "pos": 0,
-          "res": null
+          "pos": 8,
+          "res": "LOSE"
         },
         {
           "rank": 19,
@@ -4356,8 +4365,8 @@
           "trnc": null,
           "cjkc": null,
           "total": 32.0,
-          "pos": 0,
-          "res": null
+          "pos": 10,
+          "res": "LOSE"
         },
         {
           "rank": 20,
@@ -4379,8 +4388,8 @@
           "trnc": null,
           "cjkc": null,
           "total": 24.759999999999998,
-          "pos": 0,
-          "res": null
+          "pos": 3,
+          "res": "PLACE"
         }
       ]
     },
@@ -9771,6 +9780,6 @@
   ],
   "bank": {
     "start": 9.84,
-    "end": 8.53
+    "end": 8.26
   }
 }
