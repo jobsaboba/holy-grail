@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated": "2026-12-08T14:01:05+0000",
+  "updated": "2026-12-08T14:31:00+0000",
   "races": [
     {
       "time": "12:30",
@@ -1488,8 +1488,11 @@
           "trnc": null,
           "cjkc": null,
           "total": 88.8,
-          "pos": 0,
-          "res": null
+          "pos": 3,
+          "res": "LOSE",
+          "stake": 0.04,
+          "bet_profit": -0.04,
+          "bank_after": 4.43
         },
         {
           "rank": 2,
@@ -1511,8 +1514,11 @@
           "trnc": null,
           "cjkc": null,
           "total": 46.82,
-          "pos": 0,
-          "res": null
+          "pos": 1,
+          "res": "WIN",
+          "stake": 0.04,
+          "bet_profit": 0.05,
+          "bank_after": 4.43
         },
         {
           "rank": 3,
@@ -1534,8 +1540,11 @@
           "trnc": null,
           "cjkc": null,
           "total": 34.94,
-          "pos": 0,
-          "res": null
+          "pos": 4,
+          "res": "LOSE",
+          "stake": 0.04,
+          "bet_profit": -0.04,
+          "bank_after": 4.43
         },
         {
           "rank": 4,
@@ -1557,8 +1566,8 @@
           "trnc": null,
           "cjkc": null,
           "total": 27.32,
-          "pos": 0,
-          "res": null
+          "pos": 2,
+          "res": "PLACE"
         },
         {
           "rank": 5,
@@ -1603,8 +1612,8 @@
           "trnc": null,
           "cjkc": null,
           "total": 4.26,
-          "pos": 0,
-          "res": null
+          "pos": 6,
+          "res": "LOSE"
         },
         {
           "rank": 7,
@@ -1626,8 +1635,8 @@
           "trnc": null,
           "cjkc": null,
           "total": 4.17,
-          "pos": 0,
-          "res": null
+          "pos": 7,
+          "res": "LOSE"
         },
         {
           "rank": 8,
@@ -1649,8 +1658,8 @@
           "trnc": null,
           "cjkc": null,
           "total": 4.08,
-          "pos": 0,
-          "res": null
+          "pos": 5,
+          "res": "LOSE"
         }
       ]
     },
@@ -1684,7 +1693,10 @@
           "cjkc": 27.0,
           "total": 158.0,
           "pos": 0,
-          "res": null
+          "res": "LOSE",
+          "stake": 0.04,
+          "bet_profit": -0.04,
+          "bank_after": 4.35
         },
         {
           "rank": 2,
@@ -1729,8 +1741,11 @@
           "trnc": 27.0,
           "cjkc": null,
           "total": 84.0,
-          "pos": 0,
-          "res": null
+          "pos": 5,
+          "res": "LOSE",
+          "stake": 0.04,
+          "bet_profit": -0.04,
+          "bank_after": 4.35
         },
         {
           "rank": 4,
@@ -1752,8 +1767,8 @@
           "trnc": null,
           "cjkc": null,
           "total": 78.52,
-          "pos": 0,
-          "res": null
+          "pos": 1,
+          "res": "WIN"
         },
         {
           "rank": 5,
@@ -1775,8 +1790,8 @@
           "trnc": null,
           "cjkc": null,
           "total": 67.08,
-          "pos": 0,
-          "res": null
+          "pos": 3,
+          "res": "PLACE"
         },
         {
           "rank": 6,
@@ -1821,8 +1836,8 @@
           "trnc": null,
           "cjkc": null,
           "total": 53.0,
-          "pos": 0,
-          "res": null
+          "pos": 2,
+          "res": "PLACE"
         },
         {
           "rank": 8,
@@ -1844,8 +1859,8 @@
           "trnc": null,
           "cjkc": null,
           "total": 49.04,
-          "pos": 0,
-          "res": null
+          "pos": 4,
+          "res": "LOSE"
         },
         {
           "rank": 9,
@@ -1867,8 +1882,8 @@
           "trnc": null,
           "cjkc": null,
           "total": 33,
-          "pos": 0,
-          "res": null
+          "pos": 6,
+          "res": "LOSE"
         },
         {
           "rank": 10,
@@ -1891,7 +1906,7 @@
           "cjkc": null,
           "total": 26.89,
           "pos": 0,
-          "res": null
+          "res": "LOSE"
         }
       ]
     },
@@ -6731,6 +6746,6 @@
   ],
   "bank": {
     "start": 4.6,
-    "end": 4.46
+    "end": 4.35
   }
 }
