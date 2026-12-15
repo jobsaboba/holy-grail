@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated": "2026-12-15T05:00:46+0000",
+  "updated": "2026-12-15T13:00:15+0000",
   "races": [
     {
       "time": "17:00",
@@ -1237,7 +1237,7 @@
       "class": "6",
       "distance": "6f 20y",
       "going": "Standard",
-      "settled": false,
+      "settled": true,
       "runners": [
         {
           "rank": 1,
@@ -1513,7 +1513,7 @@
           "cjkc": null,
           "total": 3.0,
           "pos": 0,
-          "res": null
+          "res": "NR"
         }
       ]
     },
@@ -1524,7 +1524,7 @@
       "class": "6",
       "distance": "1m 142y",
       "going": "Standard",
-      "settled": false,
+      "settled": true,
       "runners": [
         {
           "rank": 1,
@@ -1731,7 +1731,7 @@
           "cjkc": null,
           "total": 57.26,
           "pos": 0,
-          "res": null
+          "res": "NR"
         },
         {
           "rank": 10,
