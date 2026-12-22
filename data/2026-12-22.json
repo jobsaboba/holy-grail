@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated": "2026-12-22T05:01:18+0000",
+  "updated": "2026-12-22T13:00:22+0000",
   "races": [
     {
       "time": "13:30",
@@ -250,7 +250,7 @@
       "class": "5",
       "distance": "2m 178y",
       "going": "Good-good to firm in places",
-      "settled": false,
+      "settled": true,
       "runners": [
         {
           "rank": 1,
@@ -457,7 +457,7 @@
           "cjkc": null,
           "total": 25.67,
           "pos": 0,
-          "res": null
+          "res": "NR"
         },
         {
           "rank": 10,
@@ -491,7 +491,7 @@
       "class": "3",
       "distance": "3m 4f 178y",
       "going": "Soft",
-      "settled": false,
+      "settled": true,
       "runners": [
         {
           "rank": 1,
@@ -537,7 +537,7 @@
           "cjkc": 36.0,
           "total": 203.94,
           "pos": 0,
-          "res": null
+          "res": "NR"
         },
         {
           "rank": 3,
@@ -1145,7 +1145,7 @@
       "class": "5",
       "distance": "2m 178y",
       "going": "Good-good to firm in places",
-      "settled": false,
+      "settled": true,
       "runners": [
         {
           "rank": 1,
@@ -1352,7 +1352,7 @@
           "cjkc": null,
           "total": 14.29,
           "pos": 0,
-          "res": null
+          "res": "NR"
         },
         {
           "rank": 10,
@@ -2671,7 +2671,7 @@
       "class": "6",
       "distance": "5f 21y",
       "going": "Standard",
-      "settled": false,
+      "settled": true,
       "runners": [
         {
           "rank": 1,
@@ -2809,7 +2809,7 @@
           "cjkc": null,
           "total": 53.23,
           "pos": 0,
-          "res": null
+          "res": "NR"
         },
         {
           "rank": 7,
