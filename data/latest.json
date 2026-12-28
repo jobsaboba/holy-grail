@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updated": "2026-12-28T18:00:52+0000",
+  "updated": "2026-12-28T18:31:21+0000",
   "races": [
     {
       "time": "11:40",
@@ -10483,8 +10483,11 @@
           "trnc": null,
           "cjkc": null,
           "total": 76.0,
-          "pos": 0,
-          "res": null
+          "pos": 6,
+          "res": "LOSE",
+          "stake": 0.01,
+          "bet_profit": -0.01,
+          "bank_after": -0.13
         },
         {
           "rank": 4,
@@ -10506,8 +10509,8 @@
           "trnc": null,
           "cjkc": null,
           "total": 73,
-          "pos": 0,
-          "res": null
+          "pos": 3,
+          "res": "PLACE"
         },
         {
           "rank": 5,
@@ -10529,8 +10532,8 @@
           "trnc": null,
           "cjkc": null,
           "total": 69.25,
-          "pos": 0,
-          "res": null
+          "pos": 7,
+          "res": "LOSE"
         },
         {
           "rank": 6,
@@ -10552,8 +10555,8 @@
           "trnc": null,
           "cjkc": null,
           "total": 52.739999999999995,
-          "pos": 0,
-          "res": null
+          "pos": 4,
+          "res": "LOSE"
         },
         {
           "rank": 7,
@@ -10575,8 +10578,8 @@
           "trnc": null,
           "cjkc": null,
           "total": 42.11,
-          "pos": 0,
-          "res": null
+          "pos": 5,
+          "res": "LOSE"
         },
         {
           "rank": 8,
@@ -10598,8 +10601,8 @@
           "trnc": null,
           "cjkc": null,
           "total": 30.48,
-          "pos": 0,
-          "res": null
+          "pos": 2,
+          "res": "PLACE"
         },
         {
           "rank": 9,
@@ -10621,8 +10624,8 @@
           "trnc": null,
           "cjkc": null,
           "total": 20.56,
-          "pos": 0,
-          "res": null
+          "pos": 8,
+          "res": "LOSE"
         },
         {
           "rank": 10,
@@ -10644,14 +10647,14 @@
           "trnc": null,
           "cjkc": null,
           "total": 8.0,
-          "pos": 0,
-          "res": null
+          "pos": 1,
+          "res": "WIN"
         }
       ]
     }
   ],
   "bank": {
     "start": -0.01,
-    "end": -0.12
+    "end": -0.13
   }
 }
