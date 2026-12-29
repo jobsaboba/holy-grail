@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "updated": "2026-12-29T19:31:38+0000",
+  "updated": "2026-12-29T21:00:48+0000",
   "races": [
     {
       "time": "11:40",
@@ -8333,8 +8333,11 @@
           "trnc": null,
           "cjkc": null,
           "total": 259.0,
-          "pos": 0,
-          "res": null
+          "pos": 6,
+          "res": "LOSE",
+          "stake": 0.01,
+          "bet_profit": -0.01,
+          "bank_after": -0.46
         },
         {
           "rank": 2,
@@ -8356,8 +8359,11 @@
           "trnc": null,
           "cjkc": null,
           "total": 129.2,
-          "pos": 0,
-          "res": null
+          "pos": 3,
+          "res": "LOSE",
+          "stake": 0.01,
+          "bet_profit": -0.01,
+          "bank_after": -0.46
         },
         {
           "rank": 3,
@@ -8379,8 +8385,11 @@
           "trnc": null,
           "cjkc": null,
           "total": 94.88,
-          "pos": 0,
-          "res": null
+          "pos": 5,
+          "res": "LOSE",
+          "stake": 0.01,
+          "bet_profit": -0.01,
+          "bank_after": -0.46
         },
         {
           "rank": 4,
@@ -8402,8 +8411,8 @@
           "trnc": null,
           "cjkc": null,
           "total": 85.0,
-          "pos": 0,
-          "res": null
+          "pos": 1,
+          "res": "WIN"
         },
         {
           "rank": 5,
@@ -8425,8 +8434,8 @@
           "trnc": null,
           "cjkc": null,
           "total": 67.33,
-          "pos": 0,
-          "res": null
+          "pos": 2,
+          "res": "PLACE"
         },
         {
           "rank": 6,
@@ -8448,8 +8457,8 @@
           "trnc": null,
           "cjkc": null,
           "total": 50.19,
-          "pos": 0,
-          "res": null
+          "pos": 4,
+          "res": "LOSE"
         },
         {
           "rank": 7,
@@ -8471,8 +8480,8 @@
           "trnc": null,
           "cjkc": null,
           "total": 48.33,
-          "pos": 0,
-          "res": null
+          "pos": 7,
+          "res": "LOSE"
         },
         {
           "rank": 8,
@@ -8502,6 +8511,6 @@
   ],
   "bank": {
     "start": -0.13,
-    "end": -0.43
+    "end": -0.46
   }
 }
